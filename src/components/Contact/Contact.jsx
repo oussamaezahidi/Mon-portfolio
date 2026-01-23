@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import emailjs from '@emailjs/browser';
 import './Contact.css';
 
 const Contact = () => {
@@ -20,26 +21,39 @@ const Contact = () => {
     }));
   };
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
     setIsSubmitting(true);
     setSubmitMessage('');
 
-    // Simulation d'envoi (remplacez par votre logique d'API)
-    setTimeout(() => {
-      console.log('Formulaire soumis:', formData);
-      setIsSubmitting(false);
-      setSubmitMessage({
-        type: 'success',
-        text: 'Message envoyé avec succès ! Je vous répondrai dans les plus brefs délais.'
+    // Configuration EmailJS : Remplacez par vos identifiants
+    // Obtenez-les sur https://www.emailjs.com/
+    const serviceId = 'service_aawhxxk';
+    const templateId = 'template_3layl4g';
+    const publicKey = 'PqM0bUIt-mqODHY4p';
+
+    const templateParams = {
+      from_name: formData.name,
+      from_email: formData.email,
+      subject: formData.subject,
+      message: formData.message,
+    };
+
+    emailjs.send(serviceId, templateId, templateParams, publicKey)
+      .then((response) => {
+        setSubmitMessage({
+          type: 'success',
+          text: 'Message envoyé avec succès ! Je vous répondrai dans les plus brefs délais.'
+        });
+        setFormData({ name: '', email: '', subject: '', message: '' });
+      })
+      .catch((error) => {
+        console.error('Erreur EmailJS:', error);
+        setSubmitMessage({ type: 'error', text: "Une erreur s'est produite. Veuillez réessayer." });
+      })
+      .finally(() => {
+        setIsSubmitting(false);
       });
-      setFormData({
-        name: '',
-        email: '',
-        subject: '',
-        message: ''
-      });
-    }, 1500);
   };
 
   const contactMethods = [

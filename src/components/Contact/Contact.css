@@ -173,6 +173,12 @@
   border: 1px solid #2ecc71;
 }
 
+.submit-message.error {
+  background-color: rgba(231, 76, 60, 0.1);
+  color: #c0392b;
+  border: 1px solid #e74c3c;
+}
+
 .contact-form {
   display: flex;
   flex-direction: column;
