@@ -1,70 +1,63 @@
-# Getting Started with Create React App
+# 🌐 Portfolio Développeur - Oussama Ezahidi
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+[![React](https://img.shields.io/badge/React-18.2-blue?logo=react)](https://reactjs.org)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?logo=javascript)](https://developer.mozilla.org/fr/docs/Web/JavaScript)
+[![Netlify](https://img.shields.io/badge/Netlify-Deployed-success?logo=netlify)](https://www.netlify.com)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Status](https://img.shields.io/badge/Status-Online-brightgreen)](https://flourishing-salmiakki-6f58fb.netlify.app)
 
-## Available Scripts
+**Portfolio professionnel développé avec React** présentant mes projets, compétences et expérience en développement web fullstack.
 
-In the project directory, you can run:
+## ✨ Démo Live
 
-### `npm start`
+🔗 **[https://flourishing-salmiakki-6f58fb.netlify.app](https://flourishing-salmiakki-6f58fb.netlify.app)**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+![Capture d'écran du portfolio](https://via.placeholder.com/800x400/3498db/ffffff?text=Portfolio+Oussama+Ezahidi)
+*(Remplace par une vraie capture d'écran)*
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🎯 Fonctionnalités
 
-### `npm test`
+- ✅ **Design moderne & responsive** - S'adapte à tous les appareils
+- ✅ **Navigation fluide** - Sections ancrées et transitions douces
+- ✅ **Présentation des projets** - Galerie interactive avec filtres
+- ✅ **Compétences détaillées** - Barres de progression visuelles
+- ✅ **Formulaire de contact** - Interface de communication
+- ✅ **Animations CSS** - Expérience utilisateur enrichie
+- ✅ **SEO optimisé** - Structure sémantique et métadonnées
+- ✅ **Performance optimale** - Chargement rapide et efficace
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📸 Projets Présentés
 
-### `npm run build`
+### 🌤️ OussMeteo
+Application météo intuitive développée avec React, offrant des prévisions en temps réel via l'intégration d'API externes.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+**Technologies :** React, API REST, CSS3, JavaScript
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 💼 Mon Portfolio
+Plateforme personnelle interactive mettant en valeur mon parcours professionnel, mes compétences techniques et mes réalisations.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+**Technologies :** React, React Router, CSS3, Netlify
 
-### `npm run eject`
+### 💰 MoneyMaster
+Solution mobile complète de gestion financière personnelle. Contribution majeure au développement Backend et à l'architecture API.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+**Technologies :** MySQL, API REST, Backend Architecture
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🛠️ Stack Technique
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Frontend
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Backend & Outils
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## Learn More
+### Déploiement
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📁 Structure du Projet
