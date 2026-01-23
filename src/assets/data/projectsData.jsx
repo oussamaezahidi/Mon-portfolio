@@ -28,7 +28,7 @@ const projectsData = [
     category: 'react',
     technologies: ['React', 'CSS3', 'Vite', 'Responsive Design'],
     image: project2,
-    github: 'https://github.com/oussamaezahidi/portfolio',
+    github: 'https://github.com/oussamaezahidi/Mon-portfolio',
     features: [
       'Navigation fluide',
       'Animations CSS',
