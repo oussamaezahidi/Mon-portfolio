@@ -1,133 +1,148 @@
 import React from 'react';
 import './About.css';
-import profileImg from '../../assets/images/photoProfil.jpeg';
-import CV from '../../assets/pdf/CV_2025-12-26_Oussama_Ezahidi (1).pdf';
+import CV from '../../assets/pdf/CV_Oussama_Ezahidi.docx';
 
 const About = () => {
-  const skills = [
-    { category: 'Frontend', items: ['HTML5', 'CSS3', 'JavaScript', 'React'] },
-    { category: 'Backend', items: ['PHP', 'Python', 'MySQL', 'REST API', 'C++'] },
-    { category: 'Outils', items: ['Git', 'Jira', 'Visual Studio', 'VS Code'] },
+  const infoItems = [
+    { label: '📍 Localisation', value: 'Casablanca, Maroc' },
+    { label: '📧 Email', value: 'oussamaezahidi@gmail.com', isLink: true, href: 'mailto:oussamaezahidi@gmail.com' },
+    { label: '📞 Téléphone', value: '+212 6 89 58 93 87', isLink: true, href: 'tel:+212689589387' },
+    { label: '🎓 Formation', value: 'Technicien Spécialisé (CMC)' },
+    { label: '💼 Disponibilité', value: 'Disponible immédiatement' }
+  ];
+
+  const education = [
+    {
+      year: '2024 - 2026',
+      title: 'Technicien Spécialisé — Développement Digital (Full-Stack)',
+      institution: 'CMC Casablanca-Settat (OFPPT)',
+      description: 'Formation approfondie en technologies web (React, Laravel, JavaScript, PHP, MySQL) et mobile (Flutter). Conception, gestion de bases de données et architecture logicielle.'
+    },
+    {
+      year: '2025 - 2026',
+      title: 'Certificat Qualifiant en Entrepreneuriat',
+      institution: 'CMC Casablanca-Settat',
+      description: 'Acquisition de compétences en gestion de projets innovants, création d\'entreprise et développement de compétences entrepreneuriales.'
+    },
+    {
+      year: '2022',
+      title: 'Baccalauréat Sciences Physiques',
+      institution: 'Lycée OMAR IBNO LKHATAB',
+      description: 'Obtention du baccalauréat scientifique avec une base solide en mathématiques et en physique.'
+    }
   ];
 
   const experiences = [
     {
-      year: '2023 - Présent',
-      title: 'Développeur Junior',
-      company: 'CMC Casablanca Nouaceur',
-      description: 'Actuellement en 2ème année de formation en développement digital Fullstack à CMC Casablanca Nouaceur.'
-    },
-    {
-      year: '2023 - 2024',
-      title: 'Début de Formation',
-      company: 'CMC Casablanca Nouaceur',
-      description: 'Première année de développement digital. Acquisition des bases solides en programmation.'
-    },
+      year: 'Mars - Avril 2026',
+      title: 'Stagiaire Développeur Web',
+      company: 'AFMA Group (Casablanca)',
+      description: 'Participation au développement et à l\'amélioration d\'une application interne de l\'entreprise.',
+      details: [
+        'Collaboration étroite au sein d\'une équipe de développeurs en méthodologie Agile.',
+        'Mise à jour et optimisation de fonctionnalités existantes.',
+        'Découverte et prise en main de C# (.NET) et Angular.',
+        'Application des bonnes pratiques de développement et d\'architectures modernes.'
+      ]
+    }
   ];
 
   return (
     <section id="about" className="about">
       <div className="container">
-        <div className="about-content">
-          
-          {/* Section Titre & Introduction */}
-          <div className="about-header">
-            <h2 className="section-title">À propos de moi</h2>
-            <div className="about-intro">
-              <p>
-                Passionné par le développement web, je suis actuellement en formation 
-                Fullstack. Je me spécialise dans la création d'applications modernes.
-              </p>
-              <p>
-                Mon objectif est de créer des expériences utilisateur 
-                exceptionnelles qui allient performance, accessibilité et design.
-              </p>
-            </div>
-          </div>
+        <h2 className="section-title">À propos de moi</h2>
 
-          <div className="about-grid">
-            
-            {/* Colonne de gauche - Photo & Infos */}
-            <div className="about-left">
-              <div className="about-image">
-                <div className="image-wrapper">
-                  <img src={profileImg} alt="Oussama Ezahidi" style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '12px' }} />
-                </div>
-              </div>
-              
+        <div className="about-grid">
+          {/* Colonne de gauche - Image & Infos */}
+          <div className="about-left">
+            <div className="about-card glass-card">
               <div className="personal-info">
-                <div className="info-item">
-                  <span className="info-label">📍 Localisation</span>
-                  <span className="info-value">Casablanca, Maroc</span>
-                </div>
-                <div className="info-item">
-                  <span className="info-label">💼 Disponibilité</span>
-                  <span className="info-value">Disponible pour missions</span>
-                </div>
-                <div className="info-item">
-                  <span className="info-label">🎓 Formation</span>
-                  <span className="info-value">2ème année (En cours)</span>
-                </div>
-                <div className="info-item">
-                  <span className="info-label">💻 Expérience</span>
-                  <span className="info-value">Junior</span>
-                </div>
+                {infoItems.map((item, index) => (
+                  <div key={index} className="info-item">
+                    <span className="info-label">{item.label}</span>
+                    {item.isLink ? (
+                      <a href={item.href} className="info-value info-link">
+                        {item.value}
+                      </a>
+                    ) : (
+                      <span className="info-value">{item.value}</span>
+                    )}
+                  </div>
+                ))}
               </div>
             </div>
-
-            {/* Colonne de droite - Compétences & Expériences */}
-            <div className="about-right">
-              
-              {/* Section Compétences */}
-              <div className="skills-section">
-                <h3 className="subsection-title">Compétences Techniques</h3>
-                <div className="skills-container">
-                  {skills.map((skillGroup) => (
-                    <div key={skillGroup.category} className="skill-category">
-                      <h4 className="skill-category-title">{skillGroup.category}</h4>
-                      <div className="skill-tags">
-                        {skillGroup.items.map((skill) => (
-                          <span key={skill} className="skill-tag">{skill}</span>
-                        ))}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Section Expériences */}
-              <div className="experience-section">
-                <h3 className="subsection-title">Parcours Professionnel</h3>
-                <div className="timeline">
-                  {experiences.map((exp, index) => (
-                    <div key={index} className="timeline-item">
-                      <div className="timeline-marker"></div>
-                      <div className="timeline-content">
-                        <span className="timeline-year">{exp.year}</span>
-                        <h4 className="timeline-title">{exp.title}</h4>
-                        <span className="timeline-company">{exp.company}</span>
-                        <p className="timeline-description">{exp.description}</p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Section Téléchargement CV */}
-              <div className="cv-section">
-                <a 
-                  href={CV} 
-                  download="CV_Oussama_Ezahidi.pdf"
-                  className="btn btn-primary cv-download"
-                >
-                  📄 Télécharger mon CV
-                </a>
-              </div>
-
-            </div>
-
           </div>
 
+          {/* Colonne de droite - Bio, Parcours & Expérience */}
+          <div className="about-right">
+            <div className="bio-block glass-card">
+              <h3 className="subsection-title">Profil Professionnel</h3>
+              <p className="bio-text">
+                Jeune diplômé en tant que <strong>Technicien Spécialisé en Développement Digital</strong>, option <strong>Full-Stack</strong>, 
+                je suis passionné par le développement web et la création d'applications performantes. 
+                Au cours de ma formation, j'ai développé plusieurs projets d'envergure en utilisant des technologies modernes telles que PHP, Laravel, React, JavaScript et MySQL.
+              </p>
+              <p className="bio-text">
+                Sérieux, rigoureux et autonome, je recherche activement une opportunité de collaboration où je pourrai mettre mes compétences techniques au service de projets innovants tout en continuant à développer mon expertise technique.
+              </p>
+            </div>
+
+            {/* Parcours Timeline */}
+            <div className="timeline-block glass-card">
+              <h3 className="subsection-title">Parcours & Expérience</h3>
+              
+              <div className="timeline-tabs">
+                <div className="timeline-column">
+                  <h4 className="column-title">💼 Expérience Professionnelle</h4>
+                  <div className="timeline">
+                    {experiences.map((exp, index) => (
+                      <div key={index} className="timeline-item">
+                        <div className="timeline-dot"></div>
+                        <div className="timeline-content">
+                          <span className="timeline-date">{exp.year}</span>
+                          <h5 className="timeline-title">{exp.title}</h5>
+                          <span className="timeline-company">{exp.company}</span>
+                          <p className="timeline-desc">{exp.description}</p>
+                          <ul className="timeline-bullets">
+                            {exp.details.map((detail, dIdx) => (
+                              <li key={dIdx}>{detail}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="timeline-column" style={{ marginTop: '30px' }}>
+                  <h4 className="column-title">🎓 Éducation & Formations</h4>
+                  <div className="timeline">
+                    {education.map((edu, index) => (
+                      <div key={index} className="timeline-item">
+                        <div className="timeline-dot"></div>
+                        <div className="timeline-content">
+                          <span className="timeline-date">{edu.year}</span>
+                          <h5 className="timeline-title">{edu.title}</h5>
+                          <span className="timeline-company">{edu.institution}</span>
+                          <p className="timeline-desc">{edu.description}</p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="cv-download-block">
+              <a 
+                href={CV} 
+                download="CV_Oussama_Ezahidi.docx"
+                className="btn btn-primary"
+              >
+                📄 Télécharger le CV Complet (Word)
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>

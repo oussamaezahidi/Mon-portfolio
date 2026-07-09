@@ -1,62 +1,125 @@
 import project1 from '../images/OussMeteo.png';
-import project2 from '../images/portfolio.jpg';
-import project3 from '../images/monemaster.jpeg';
+import project2 from '../images/edudev.jpg'; // Logo for EduDev
+import project3 from '../images/monemaster.jpeg'; // For MoneyMaster
 
 const projectsData = [
   {
     id: 1,
-    title: 'OussMeteo',
-    description: 'Application météo intuitive développée avec React, offrant des prévisions en temps réel via l\'intégration d\'API externes.',
-    category: 'react',
-    technologies: ['React', 'React Router', 'Hooks (useState, useEffect)', 'Fetch API', 'OpenWeatherMap API'],
-    image: project1,
-    github: 'https://github.com/oussamaezahidi/react-weather-app',
+    title: 'EduDev',
+    description: 'Plateforme web de gestion des ressources pédagogiques sécurisée développée en Laravel et React pour mon Projet de Fin d’Études.',
+    category: 'web',
+    technologies: ['Laravel', 'React', 'MySQL', 'REST API', 'JWT', 'Git', 'CSS3'],
+    image: project2,
+    github: 'https://github.com/ezahidioussama/edudev.git',
     features: [
-      'Recherche météo par nom de ville',
-      'Données en temps réel',
-      'Affichage de la température et des conditions',
-      'Navigation entre les pages',
+      'Authentification sécurisée avec JWT & gestion des rôles (Admin, Formateur, Stagiaire)',
+      'Gestion complète des cours, modules, utilisateurs et documents pédagogiques',
+      'Visualiseur PDF intégré pour consulter les cours en ligne',
+      'Tableau de bord dynamique avec statistiques en temps réel'
     ],
     status: 'Complété',
     date: '2026',
-    overview: `OussMeteo est une application web réactive conçue pour fournir des informations météorologiques précises et instantanées pour n'importe quelle ville dans le monde. Ce projet illustre la maîtrise des concepts fondamentaux de React, notamment la gestion d'état, les hooks et l'intégration d'API RESTful (OpenWeatherMap), tout en offrant une interface utilisateur épurée et ergonomique.`
+    overview: `EduDev est une plateforme web moderne et performante de gestion des ressources pédagogiques, réalisée en tant que <strong>Projet de Fin d'Études</strong> à la CMC Casablanca-Settat. L'application résout les problèmes de distribution de contenu pédagogique en offrant un espace structuré pour les formateurs et les stagiaires.<br/><br/>L'architecture est entièrement découplée : un backend robuste sous forme d'<strong>API REST avec Laravel</strong> gérant la logique métier, la sécurité et la base de données MySQL, et un frontend réactif développé en <strong>React</strong> offrant une interface fluide et interactive pour les utilisateurs. JWT est utilisé pour sécuriser les requêtes entre le client et le serveur.`,
+    challenges: {
+      encountered: [
+        'Sécurisation des routes et gestion des permissions selon les rôles (RBAC)',
+        'Intégration d\'un visualiseur PDF performant sans ralentir l\'interface',
+        'Consommation fluide des APIs Laravel paginées côté React'
+      ],
+      solved: [
+        'Mise en place de middlewares personnalisés sous Laravel et de routeurs protégés côté React',
+        'Utilisation de bibliothèques optimisées et lazy loading pour le chargement des fichiers PDF',
+        'Implémentation de contrôles d\'état globaux avec React Context et d\'un système de cache basique'
+      ]
+    },
+    codeSnippet: `// Exemple de route sécurisée dans Laravel (api.php)
+Route::group(['middleware' => ['auth:api']], function () {
+    Route::get('/courses', [CourseController::class, 'index']);
+    Route::post('/courses', [CourseController::class, 'store'])->middleware('role:formateur,admin');
+    Route::put('/courses/{id}', [CourseController::class, 'update'])->middleware('role:formateur,admin');
+});`
   },
   {
     id: 2,
-    title: 'Mon Portfolio',
-    description: 'Plateforme personnelle interactive mettant en valeur mon parcours professionnel, mes compétences techniques et mes réalisations.',
-    category: 'react',
-    technologies: ['React', 'CSS3', 'Vite', 'Responsive Design'],
-    image: project2,
-    github: 'https://github.com/oussamaezahidi/Mon-portfolio',
-    features: [
-      'Navigation fluide',
-      'Animations CSS',
-      'Formulaire de contact',
-      'Design moderne',
-    ],
-    status: 'Complété',
-    date: '2026',
-    overview: `Ce portfolio numérique est une vitrine de mon expertise en développement web. Conçu avec React et Vite, il propose une navigation fluide et une expérience utilisateur optimisée. Il démontre ma capacité à concevoir des interfaces modernes et responsives, intégrant des animations subtiles et une structure de code maintenable pour présenter efficacement mes projets et mon profil.`
-  },
-  {
-    id: 3,
     title: 'MoneyMaster',
-    description: 'Solution mobile complète de gestion financière personnelle. Contribution majeure au développement Backend et à l\'architecture API.',
+    description: 'Application mobile de gestion financière personnelle multiplateforme avec frontend Flutter et backend API REST en PHP.',
     category: 'mobile',
-    technologies: ['PHP', 'MySQL', 'REST API', 'Mobile Integration'],
+    technologies: ['Flutter', 'PHP', 'MySQL', 'REST API', 'Git', 'Dart'],
     image: project3,
     github: 'https://github.com/dryofficer21/MoneyMaster',
     features: [
-      'Conception et développement d\'API REST',
-      'Gestion de base de données MySQL',
-      'Collaboration avec l\'équipe Backend',
-      'Architecture pour application mobile',
+      'Suivi en temps réel des revenus et des dépenses par catégories',
+      'Visualisation des statistiques financières avec graphiques interactifs',
+      'Architecture API REST performante développée en PHP pour la persistance des données',
+      'Collaboration d\'équipe structurée via Git'
     ],
     status: 'En cours',
-    date: 'Début Nov 2025',
-    overview: `MoneyMaster est une application mobile innovante dédiée à l'optimisation de la gestion financière personnelle. Actuellement en phase de développement actif, ce projet vise à offrir des outils d'analyse et de suivi budgétaire avancés.<br/><br/><strong>Mon rôle :</strong> En tant que développeur Backend au sein de l'équipe technique, je suis responsable de l'architecture et de l'implémentation des API REST en PHP. Je gère également la conception et l'optimisation de la base de données MySQL, assurant une communication sécurisée et performante entre le serveur et l'application mobile.`
+    date: 'Nov 2025 - Présent',
+    overview: `MoneyMaster est une solution mobile moderne et intuitive conçue pour aider les utilisateurs à optimiser et suivre leur budget personnel. Ce projet a été développé en équipe, me permettant de collaborer activement sur l'intégration et l'architecture globale.<br/><br/><strong>Mon rôle :</strong> J'ai principalement travaillé sur le développement de l'interface utilisateur en <strong>Flutter / Dart</strong>, ainsi que sur l'intégration et la consommation de l'<strong>API backend en PHP</strong>. J'ai également participé à la conception de la base de données MySQL et à l'optimisation des requêtes pour garantir des temps de réponse rapides sur mobile.`,
+    challenges: {
+      encountered: [
+        'Synchronisation en temps réel des données locales avec l\'API distante',
+        'Conception de graphiques statistiques animés et réactifs sur mobile',
+        'Résolution des conflits de code lors des fusions Git en équipe'
+      ],
+      solved: [
+        'Mise en place d\'un State Management solide avec Flutter et requêtes HTTP asynchrones',
+        'Utilisation de packages graphiques performants optimisés pour le moteur de rendu de Flutter',
+        'Mise en place d\'une politique de branche stricte (Git Flow) et réunions de synchronisation quotidiennes'
+      ]
+    },
+    codeSnippet: `// Flutter: Service d'appel API pour récupérer les transactions
+Future<List<Transaction>> fetchTransactions() async {
+  final response = await http.get(Uri.parse('$baseUrl/transactions.php'), headers: {
+    'Authorization': 'Bearer $token',
+  });
+  if (response.statusCode == 200) {
+    List jsonResponse = json.decode(response.body);
+    return jsonResponse.map((data) => Transaction.fromJson(data)).toList();
+  } else {
+    throw Exception('Failed to load transactions');
+  }
+}`
+  },
+  {
+    id: 3,
+    title: 'OussMeteo',
+    description: 'Application météo intuitive développée avec React, offrant des prévisions en temps réel via l\'intégration d\'API externes.',
+    category: 'web',
+    technologies: ['React', 'React Router', 'Fetch API', 'OpenWeatherMap API', 'CSS3', 'JavaScript'],
+    image: project1,
+    github: 'https://github.com/oussamaezahidi/react-weather-app',
+    features: [
+      'Recherche météo instantanée par nom de ville dans le monde entier',
+      'Données climatiques complètes (température, humidité, vent, prévisions)',
+      'Interface dynamique qui s\'adapte aux conditions météo actuelles',
+      'Navigation fluide entre les vues détaillées'
+    ],
+    status: 'Complété',
+    date: '2026',
+    overview: `OussMeteo est une application météo interactive et réactive conçue pour fournir des informations climatiques instantanées. Ce projet m'a permis de consolider mes compétences en intégration d'APIs tierces et en gestion d'états asynchrones en React.<br/><br/>L'interface est moderne et épurée, mettant l'accent sur l'expérience utilisateur et la clarté des informations fournies, avec des animations légères pour illustrer les différentes conditions météo.`,
+    challenges: {
+      encountered: [
+        'Gestion des erreurs d\'API pour les villes non trouvées ou requêtes échouées',
+        'Changement de style dynamique du background selon le climat de la ville'
+      ],
+      solved: [
+        'Mise en place d\'une validation stricte et blocs try/catch avec messages conviviaux pour l\'utilisateur',
+        'Liaison dynamique des classes CSS aux variables d\'état représentant le code météo de l\'API'
+      ]
+    },
+    codeSnippet: `// React: Récupération des données météo avec fetch
+const getWeather = async (city) => {
+  try {
+    const response = await fetch(\`\${api.base}weather?q=\${city}&units=metric&APPID=\${api.key}\`);
+    if (!response.ok) throw new Error('Ville non trouvée');
+    const data = await response.json();
+    setWeather(data);
+  } catch (err) {
+    setError(err.message);
+  }
+};`
   }
 ];
 
-export default projectsData;
+export default projectsData;

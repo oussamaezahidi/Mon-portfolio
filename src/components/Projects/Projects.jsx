@@ -6,7 +6,7 @@ import './Projects.css';
 const Projects = () => {
   const [filter, setFilter] = useState('all');
   
-  const categories = ['all', 'react', 'mobile'];
+  const categories = ['all', 'web', 'mobile'];
   
   const filteredProjects = filter === 'all' 
     ? projectsData 
@@ -26,7 +26,7 @@ const Projects = () => {
               onClick={() => setFilter(category)}
             >
               {category === 'all' ? 'Tous' : 
-               category === 'react' ? 'React' :
+               category === 'web' ? 'Web / Full-stack' :
                category === 'mobile' ? 'Mobile' : category}
             </button>
           ))}

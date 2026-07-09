@@ -4,35 +4,43 @@ import profileImg from '../../assets/images/photoProfil.jpeg';
 
 const Hero = () => {
   return (
-    <section className="hero">
+    <section className="hero" id="home">
       <div className="container">
         <div className="hero-content">
           <div className="hero-text">
+            <span className="hero-welcome">Bienvenue sur mon portfolio</span>
             <h1 className="hero-title">
               Bonjour, je suis <span className="highlight">Oussama Ezahidi</span>
             </h1>
-            <h2 className="hero-subtitle">Développeur web passionné</h2>
+            <h2 className="hero-subtitle">Junior Full Stack Developer</h2>
             <p className="hero-description">
-             j’aime créer des applications modernes, fonctionnelles et bien structurées. 
-             Curieux et motivé, je cherche constamment à améliorer mes compétences et à relever de nouveaux défis techniques.
+              Diplômé en tant que Technicien Spécialisé en Développement Digital, option Full-Stack.
+              Je crée des applications web et mobiles modernes, performantes et sécurisées.
             </p>
             <div className="hero-buttons">
               <a href="#projects" className="btn btn-primary">
-                Voir mes projets
+                Voir mes projets 🚀
               </a>
               <a href="#contact" className="btn btn-secondary">
-                Me contacter
+                Me contacter ✉️
               </a>
             </div>
           </div>
           <div className="hero-image">
-            <img src={profileImg} alt="Oussama Ezahidi" style={{ width: '350px', height: '350px', objectFit: 'cover', borderRadius: '50%', border: '4px solid var(--primary-color, #3498db)', boxShadow: '0 10px 30px rgba(0,0,0,0.1)' }} />
+            <div className="image-glow-container">
+              <div className="image-glow"></div>
+              <img 
+                src={profileImg} 
+                alt="Oussama Ezahidi" 
+                className="profile-img-styled" 
+              />
+            </div>
           </div>
         </div>
         
         {/* Scroll indicator */}
         <div className="scroll-indicator">
-          <span>Scroll</span>
+          <span>Défiler</span>
           <div className="mouse">
             <div className="wheel"></div>
           </div>

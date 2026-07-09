@@ -1,10 +1,24 @@
-import React, { useState } from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import React, { useState, useEffect } from 'react';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import './Header.css';
-import CV from '../../assets/pdf/CV_2025-12-26_Oussama_Ezahidi (1).pdf';
+import CV from '../../assets/pdf/CV_Oussama_Ezahidi.docx';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const location = useLocation();
+
+  useEffect(() => {
+    const handleScroll = () => {
+      if (window.scrollY > 20) {
+        setScrolled(true);
+      } else {
+        setScrolled(false);
+      }
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   const navItems = [
     { path: '/', label: 'Accueil' },
@@ -18,13 +32,25 @@ const Header = () => {
     setIsMenuOpen(!isMenuOpen);
   };
 
+  // Traiter le clic sur les ancres (comme /#about) depuis une autre page
+  const handleNavClick = (path) => {
+    setIsMenuOpen(false);
+    if (path.startsWith('/#') && location.pathname === '/') {
+      const id = path.replace('/#', '');
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  };
+
   return (
-    <header className="header">
+    <header className={`header ${scrolled ? 'scrolled' : ''}`}>
       <div className="container">
         <div className="header-content">
           {/* Logo */}
-          <Link to="/" className="logo">
-            <span className="logo-text">Oussama Ezahidi</span>
+          <Link to="/" className="logo" onClick={() => handleNavClick('/')}>
+            <span className="logo-text">Oussama Ezahidi<span className="logo-dot">.</span></span>
           </Link>
 
           {/* Navigation Desktop */}
@@ -33,15 +59,20 @@ const Header = () => {
               {navItems.map((item) => (
                 <li key={item.path} className="nav-item">
                   {item.path.startsWith('/#') ? (
-                    <a href={item.path} className="nav-link">
+                    <a 
+                      href={item.path} 
+                      className="nav-link"
+                      onClick={() => handleNavClick(item.path)}
+                    >
                       {item.label}
                     </a>
                   ) : (
                     <NavLink 
                       to={item.path} 
                       className={({ isActive }) => 
-                        `nav-link ${isActive ? 'active' : ''}`
+                        `nav-link ${isActive && location.hash === '' ? 'active' : ''}`
                       }
+                      onClick={() => handleNavClick(item.path)}
                     >
                       {item.label}
                     </NavLink>
@@ -51,10 +82,10 @@ const Header = () => {
             </ul>
             <a 
               href={CV} 
-              download="CV_Oussama_Ezahidi.pdf" 
-              className="nav-link"
-              style={{ marginLeft: '20px', fontWeight: 'bold', cursor: 'pointer' }}
+              download="CV_Oussama_Ezahidi.docx" 
+              className="btn btn-primary cv-btn-desktop"
             >
+              CV 📄
             </a>
           </nav>
 
@@ -76,7 +107,7 @@ const Header = () => {
                     <a 
                       href={item.path} 
                       className="nav-link-mobile"
-                      onClick={() => setIsMenuOpen(false)}
+                      onClick={() => handleNavClick(item.path)}
                     >
                       {item.label}
                     </a>
@@ -84,23 +115,24 @@ const Header = () => {
                     <NavLink 
                       to={item.path} 
                       className={({ isActive }) => 
-                        `nav-link-mobile ${isActive ? 'active' : ''}`
+                        `nav-link-mobile ${isActive && location.hash === '' ? 'active' : ''}`
                       }
-                      onClick={() => setIsMenuOpen(false)}
+                      onClick={() => handleNavClick(item.path)}
                     >
                       {item.label}
                     </NavLink>
                   )}
                 </li>
               ))}
-              <li className="nav-item-mobile">
+              <li className="nav-item-mobile" style={{ marginTop: '20px' }}>
                 <a 
                   href={CV} 
-                  download="CV_Oussama_Ezahidi.pdf"
-                  className="nav-link-mobile"
+                  download="CV_Oussama_Ezahidi.docx"
+                  className="btn btn-primary"
+                  style={{ width: '100%' }}
                   onClick={() => setIsMenuOpen(false)}
                 >
-                  Télécharger CV
+                  Télécharger CV 📄
                 </a>
               </li>
             </ul>

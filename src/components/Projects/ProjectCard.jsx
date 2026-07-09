@@ -3,32 +3,25 @@ import { Link } from 'react-router-dom';
 
 const ProjectCard = ({ project }) => {
   return (
-    <div className="project-card">
+    <div className="project-card glass-card">
       <div className="project-image">
-        <img src={project.image} alt={project.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-        <div className="project-overlay">
-          <div className="overlay-content">
-            <h4>Technologies:</h4>
-            <div className="tech-tags">
-              {project.technologies.map(tech => (
-                <span key={tech} className="tech-tag">{tech}</span>
-              ))}
-            </div>
-          </div>
-        </div>
+        <img src={project.image} alt={project.title} className="project-img-el" />
+        <span className="project-badge">
+          {project.category === 'web' ? 'Web / Full-stack' : 'Mobile'}
+        </span>
       </div>
       
       <div className="project-content">
-        <h3 className="project-title">{project.title}</h3>
-        <p className="project-description">{project.description}</p>
+        <h3 className="project-title-text">{project.title}</h3>
+        <p className="project-desc-text">{project.description}</p>
         
-        <div className="project-features">
-          <h4>Fonctionnalités:</h4>
-          <ul>
-            {project.features.slice(0, 3).map((feature, index) => (
-              <li key={index}>{feature}</li>
-            ))}
-          </ul>
+        <div className="tech-tags">
+          {project.technologies.slice(0, 4).map(tech => (
+            <span key={tech} className="tech-tag">{tech}</span>
+          ))}
+          {project.technologies.length > 4 && (
+            <span className="tech-tag tech-tag-more">+{project.technologies.length - 4}</span>
+          )}
         </div>
         
         <div className="project-links">
@@ -36,15 +29,15 @@ const ProjectCard = ({ project }) => {
             href={project.github} 
             target="_blank" 
             rel="noopener noreferrer"
-            className="project-link"
+            className="btn btn-secondary link-btn"
           >
-            Code
+            GitHub
           </a>
           <Link 
             to={`/project/${project.id}`}
-            className="project-link details"
+            className="btn btn-primary link-btn"
           >
-            Détails
+            Détails ➔
           </Link>
         </div>
       </div>
