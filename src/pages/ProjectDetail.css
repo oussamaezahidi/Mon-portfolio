@@ -57,7 +57,7 @@
 
 .project-title {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 2.8rem;
+  font-size: clamp(2rem, 5vw, 2.8rem);
   font-weight: 800;
   margin-bottom: 12px;
   line-height: 1.2;
@@ -144,10 +144,14 @@
   display: flex;
   flex-direction: column;
   gap: 24px;
+  min-width: 0; /* CRITICAL: allows grid item to shrink below content size */
+  overflow: hidden;
 }
 
 .project-section {
   padding: 30px;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .project-section h2 {
@@ -258,6 +262,7 @@
   padding: 0 !important;
   background: #0f172a !important;
   border-color: #1e293b !important;
+  max-width: 100%;
 }
 
 .code-header {
@@ -282,6 +287,7 @@
   line-height: 1.6;
   overflow-x: auto;
   margin: 0;
+  max-width: 100%;
 }
 
 /* Sidebar */
@@ -314,7 +320,7 @@
 .technology-item {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   padding: 8px 12px;
   background: #f8fafc;
   border: 1px solid var(--border-color);
@@ -328,7 +334,10 @@
 }
 
 .tech-icon {
-  font-size: 0.9rem;
+  font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .tech-name {
@@ -354,7 +363,7 @@
 
 .related-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 20px;
 }
 
@@ -434,10 +443,6 @@
 }
 
 @media (max-width: 768px) {
-  .project-title {
-    font-size: 2.2rem;
-  }
-  
   .project-subtitle {
     font-size: 1rem;
   }
@@ -448,5 +453,11 @@
   
   .project-section {
     padding: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .related-grid {
+    grid-template-columns: 1fr;
   }
 }

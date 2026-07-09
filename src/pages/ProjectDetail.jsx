@@ -1,7 +1,52 @@
 import React, { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
+import { 
+  SiLaravel, SiReact, SiMysql, SiJsonwebtokens, SiGit, 
+  SiFlutter, SiPhp, SiDart, SiReactrouter, SiJavascript, SiHtml5
+} from 'react-icons/si';
+import { TbApi } from 'react-icons/tb';
+import { FaCloud, FaCss3, FaCog, FaExclamationTriangle, FaCheck } from 'react-icons/fa';
 import projectsData from '../assets/data/projectsData';
 import './ProjectDetail.css';
+
+// Helper to get real technology icons
+const getTechIcon = (tech) => {
+  const normalized = tech.toLowerCase().trim();
+  switch (normalized) {
+    case 'laravel':
+      return <SiLaravel style={{ color: '#FF2D20' }} />;
+    case 'react':
+      return <SiReact style={{ color: '#61DAFB' }} />;
+    case 'mysql':
+      return <SiMysql style={{ color: '#4479A1' }} />;
+    case 'rest api':
+      return <TbApi style={{ color: '#4F46E5' }} />;
+    case 'jwt':
+      return <SiJsonwebtokens style={{ color: '#D63AFF' }} />;
+    case 'git':
+      return <SiGit style={{ color: '#F05032' }} />;
+    case 'css3':
+      return <FaCss3 style={{ color: '#1572B6' }} />;
+    case 'html5':
+      return <SiHtml5 style={{ color: '#E34F26' }} />;
+    case 'flutter':
+      return <SiFlutter style={{ color: '#02569B' }} />;
+    case 'php':
+      return <SiPhp style={{ color: '#777BB4' }} />;
+    case 'dart':
+      return <SiDart style={{ color: '#0175C2' }} />;
+    case 'react router':
+      return <SiReactrouter style={{ color: '#CA4245' }} />;
+    case 'javascript':
+      return <SiJavascript style={{ color: '#F7DF1E', backgroundColor: '#000000', borderRadius: '2px', padding: '1px' }} />;
+    case 'fetch api':
+      return <TbApi style={{ color: '#0d9488' }} />;
+    case 'openweathermap api':
+      return <FaCloud style={{ color: '#EB6E4B' }} />;
+    default:
+      return <FaCog style={{ color: '#94a3b8' }} />;
+  }
+};
 
 const ProjectDetail = () => {
   const { id } = useParams();
@@ -128,7 +173,10 @@ const ProjectDetail = () => {
                   <h2>Défis et Solutions</h2>
                   <div className="challenges-grid">
                     <div className="challenge-card glass-card">
-                      <h3>🎯 Défis Rencontrés</h3>
+                      <h3>
+                        <FaExclamationTriangle style={{ color: '#ef4444', marginRight: '8px', fontSize: '0.95rem' }} /> 
+                        Défis Rencontrés
+                      </h3>
                       <ul>
                         {project.challenges.encountered.map((challenge, cIdx) => (
                           <li key={cIdx}>{challenge}</li>
@@ -136,7 +184,10 @@ const ProjectDetail = () => {
                       </ul>
                     </div>
                     <div className="challenge-card glass-card">
-                      <h3>💡 Solutions Implémentées</h3>
+                      <h3>
+                        <FaCheck style={{ color: '#10b981', marginRight: '8px', fontSize: '0.95rem' }} /> 
+                        Solutions Implémentées
+                      </h3>
                       <ul>
                         {project.challenges.solved.map((solution, sIdx) => (
                           <li key={sIdx}>{solution}</li>
@@ -175,7 +226,7 @@ const ProjectDetail = () => {
                 <div className="technologies-list">
                   {project.technologies.map((tech) => (
                     <div key={tech} className="technology-item">
-                      <span className="tech-icon">⚙️</span>
+                      <span className="tech-icon">{getTechIcon(tech)}</span>
                       <span className="tech-name">{tech}</span>
                     </div>
                   ))}

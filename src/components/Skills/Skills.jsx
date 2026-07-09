@@ -1,11 +1,16 @@
 import React from 'react';
+import { 
+  FaServer, FaLaptopCode, FaMobileAlt, FaDatabase, FaCode, 
+  FaTools, FaProjectDiagram, FaTasks, FaCertificate, FaLanguage, 
+  FaUserCheck, FaUsers, FaBrain, FaBullseye, FaLightbulb 
+} from 'react-icons/fa';
 import './Skills.css';
 
 const Skills = () => {
   const skillCategories = [
     {
       category: 'Backend & API',
-      icon: '⚙️',
+      icon: <FaServer style={{ color: '#4F46E5' }} />,
       skills: [
         { name: 'PHP', level: 85 },
         { name: 'Laravel', level: 80 },
@@ -14,7 +19,7 @@ const Skills = () => {
     },
     {
       category: 'Frontend & UI',
-      icon: '🎨',
+      icon: <FaLaptopCode style={{ color: '#0ea5e9' }} />,
       skills: [
         { name: 'React', level: 80 },
         { name: 'JavaScript (ES6+)', level: 85 },
@@ -23,14 +28,14 @@ const Skills = () => {
     },
     {
       category: 'Développement Mobile',
-      icon: '📱',
+      icon: <FaMobileAlt style={{ color: '#10b981' }} />,
       skills: [
         { name: 'Flutter', level: 75 }
       ]
     },
     {
       category: 'Bases de Données',
-      icon: '💾',
+      icon: <FaDatabase style={{ color: '#f59e0b' }} />,
       skills: [
         { name: 'MySQL', level: 85 },
         { name: 'phpMyAdmin', level: 85 }
@@ -38,7 +43,7 @@ const Skills = () => {
     },
     {
       category: 'Langages de Programmation',
-      icon: '💻',
+      icon: <FaCode style={{ color: '#3b82f6' }} />,
       skills: [
         { name: 'PHP', level: 85 },
         { name: 'JavaScript', level: 85 },
@@ -48,7 +53,7 @@ const Skills = () => {
     },
     {
       category: 'Outils',
-      icon: '🛠️',
+      icon: <FaTools style={{ color: '#64748b' }} />,
       skills: [
         { name: 'Git & GitHub', level: 85 },
         { name: 'Postman', level: 80 },
@@ -58,7 +63,7 @@ const Skills = () => {
     },
     {
       category: 'Architecture & Concepts',
-      icon: '🏗️',
+      icon: <FaProjectDiagram style={{ color: '#8b5cf6' }} />,
       skills: [
         { name: 'MVC', level: 85 },
         { name: 'POO (Programmation Orientée Objet)', level: 85 }
@@ -66,7 +71,7 @@ const Skills = () => {
     },
     {
       category: 'Méthodologies',
-      icon: '📋',
+      icon: <FaTasks style={{ color: '#ec4899' }} />,
       skills: [
         { name: 'Scrum', level: 80 },
         { name: 'Agile', level: 80 }
@@ -87,10 +92,10 @@ const Skills = () => {
   ];
 
   const softSkills = [
-    { name: 'Esprit d\'équipe', icon: '🤝' },
-    { name: 'Résolution de problèmes', icon: '🧩' },
-    { name: 'Autonomie', icon: '🎯' },
-    { name: 'Apprentissage rapide', icon: '⚡' }
+    { name: "Esprit d'équipe", icon: <FaUsers style={{ color: '#3b82f6' }} /> },
+    { name: 'Résolution de problèmes', icon: <FaBrain style={{ color: '#ec4899' }} /> },
+    { name: 'Autonomie', icon: <FaBullseye style={{ color: '#ef4444' }} /> },
+    { name: 'Apprentissage rapide', icon: <FaLightbulb style={{ color: '#eab308' }} /> }
   ];
 
   return (
@@ -126,7 +131,10 @@ const Skills = () => {
         <div className="additional-skills-grid">
           {/* Certifications */}
           <div className="additional-card glass-card">
-            <h3 className="sub-section-title">📜 Certifications</h3>
+            <h3 className="sub-section-title">
+              <FaCertificate style={{ color: '#f59e0b', marginRight: '8px' }} /> 
+              Certifications
+            </h3>
             <div className="cert-list">
               {certifications.map((cert, idx) => (
                 <div key={idx} className="cert-item">
@@ -142,7 +150,10 @@ const Skills = () => {
 
           {/* Langues */}
           <div className="additional-card glass-card">
-            <h3 className="sub-section-title">🗣️ Langues</h3>
+            <h3 className="sub-section-title">
+              <FaLanguage style={{ color: '#3b82f6', marginRight: '8px' }} /> 
+              Langues
+            </h3>
             <div className="lang-list">
               {languages.map((lang, idx) => (
                 <div key={idx} className="lang-item">
@@ -160,7 +171,10 @@ const Skills = () => {
 
           {/* Soft Skills */}
           <div className="additional-card glass-card">
-            <h3 className="sub-section-title">✨ Compétences Comportementales</h3>
+            <h3 className="sub-section-title">
+              <FaUserCheck style={{ color: '#10b981', marginRight: '8px' }} /> 
+              Compétences Comportementales
+            </h3>
             <div className="soft-grid">
               {softSkills.map((soft, idx) => (
                 <div key={idx} className="soft-item glass-card">

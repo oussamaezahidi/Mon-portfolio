@@ -1,14 +1,39 @@
 import React from 'react';
+import { FaMapMarkerAlt, FaEnvelope, FaPhone, FaGraduationCap, FaBriefcase } from 'react-icons/fa';
 import './About.css';
 import CV from '../../assets/pdf/CV_Oussama_Ezahidi.docx';
 
 const About = () => {
   const infoItems = [
-    { label: '📍 Localisation', value: 'Casablanca, Maroc' },
-    { label: '📧 Email', value: 'oussamaezahidi@gmail.com', isLink: true, href: 'mailto:oussamaezahidi@gmail.com' },
-    { label: '📞 Téléphone', value: '+212 6 89 58 93 87', isLink: true, href: 'tel:+212689589387' },
-    { label: '🎓 Formation', value: 'Technicien Spécialisé (CMC)' },
-    { label: '💼 Disponibilité', value: 'Disponible immédiatement' }
+    { 
+      label: 'Localisation', 
+      icon: <FaMapMarkerAlt style={{ marginRight: '8px', color: 'var(--secondary-color)', fontSize: '0.9rem' }} />, 
+      value: 'Casablanca, Maroc' 
+    },
+    { 
+      label: 'Email', 
+      icon: <FaEnvelope style={{ marginRight: '8px', color: 'var(--secondary-color)', fontSize: '0.9rem' }} />, 
+      value: 'oussamaezahidi@gmail.com', 
+      isLink: true, 
+      href: 'mailto:oussamaezahidi@gmail.com' 
+    },
+    { 
+      label: 'Téléphone', 
+      icon: <FaPhone style={{ marginRight: '8px', color: 'var(--secondary-color)', fontSize: '0.9rem' }} />, 
+      value: '+212 6 89 58 93 87', 
+      isLink: true, 
+      href: 'tel:+212689589387' 
+    },
+    { 
+      label: 'Formation', 
+      icon: <FaGraduationCap style={{ marginRight: '8px', color: 'var(--secondary-color)', fontSize: '0.9rem' }} />, 
+      value: 'Technicien Spécialisé (CMC)' 
+    },
+    { 
+      label: 'Disponibilité', 
+      icon: <FaBriefcase style={{ marginRight: '8px', color: 'var(--secondary-color)', fontSize: '0.9rem' }} />, 
+      value: 'Disponible immédiatement' 
+    }
   ];
 
   const education = [
@@ -53,13 +78,16 @@ const About = () => {
         <h2 className="section-title">À propos de moi</h2>
 
         <div className="about-grid">
-          {/* Colonne de gauche - Image & Infos */}
+          {/* Colonne de gauche - Infos */}
           <div className="about-left">
             <div className="about-card glass-card">
               <div className="personal-info">
                 {infoItems.map((item, index) => (
                   <div key={index} className="info-item">
-                    <span className="info-label">{item.label}</span>
+                    <span className="info-label">
+                      {item.icon}
+                      {item.label}
+                    </span>
                     {item.isLink ? (
                       <a href={item.href} className="info-value info-link">
                         {item.value}
@@ -93,7 +121,10 @@ const About = () => {
               
               <div className="timeline-tabs">
                 <div className="timeline-column">
-                  <h4 className="column-title">💼 Expérience Professionnelle</h4>
+                  <h4 className="column-title">
+                    <FaBriefcase style={{ color: 'var(--secondary-color)', marginRight: '8px', verticalAlign: 'middle' }} />
+                    Expérience Professionnelle
+                  </h4>
                   <div className="timeline">
                     {experiences.map((exp, index) => (
                       <div key={index} className="timeline-item">
@@ -115,7 +146,10 @@ const About = () => {
                 </div>
 
                 <div className="timeline-column" style={{ marginTop: '30px' }}>
-                  <h4 className="column-title">🎓 Éducation & Formations</h4>
+                  <h4 className="column-title">
+                    <FaGraduationCap style={{ color: 'var(--secondary-color)', marginRight: '8px', verticalAlign: 'middle' }} />
+                    Éducation & Formations
+                  </h4>
                   <div className="timeline">
                     {education.map((edu, index) => (
                       <div key={index} className="timeline-item">
