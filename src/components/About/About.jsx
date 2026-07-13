@@ -1,7 +1,7 @@
 import React from 'react';
 import { FaMapMarkerAlt, FaEnvelope, FaPhone, FaGraduationCap, FaBriefcase } from 'react-icons/fa';
 import './About.css';
-import CV from '../../assets/pdf/CV_Oussama_Ezahidi.docx';
+import CV from '../../assets/pdf/CV_Oussama_Ezahidi.pdf';
 
 const About = () => {
   const infoItems = [
@@ -170,10 +170,10 @@ const About = () => {
             <div className="cv-download-block">
               <a 
                 href={CV} 
-                download="CV_Oussama_Ezahidi.docx"
+                download="CV_Oussama_Ezahidi.pdf"
                 className="btn btn-primary"
               >
-                📄 Télécharger le CV Complet (Word)
+                📄 Télécharger le CV Complet (PDF)
               </a>
             </div>
           </div>
