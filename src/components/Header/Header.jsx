@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import './Header.css';
-import CV from '../../assets/pdf/CV_Oussama_Ezahidi.docx';
+import CV from '../../assets/pdf/CV_Oussama_Ezahidi.pdf';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -82,7 +82,7 @@ const Header = () => {
             </ul>
             <a 
               href={CV} 
-              download="CV_Oussama_Ezahidi.docx" 
+              download="CV_Oussama_Ezahidi.pdf" 
               className="btn btn-primary cv-btn-desktop"
             >
               CV 📄
@@ -127,7 +127,7 @@ const Header = () => {
               <li className="nav-item-mobile" style={{ marginTop: '20px' }}>
                 <a 
                   href={CV} 
-                  download="CV_Oussama_Ezahidi.docx"
+                  download="CV_Oussama_Ezahidi.pdf"
                   className="btn btn-primary"
                   style={{ width: '100%' }}
                   onClick={() => setIsMenuOpen(false)}
