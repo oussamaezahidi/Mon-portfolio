@@ -14,8 +14,8 @@ const Hero = () => {
             </h1>
             <h2 className="hero-subtitle">Junior Full Stack Developer</h2>
             <p className="hero-description">
-              Diplômé en tant que Technicien Spécialisé en Développement Digital, option Full-Stack.
-              Je crée des applications web et mobiles modernes, performantes et sécurisées.
+              Diplômé en Développement Digital, option Full-Stack, je crée des applications web et mobiles avec Laravel, React et Flutter.
+              Je recherche une première opportunité professionnelle pour contribuer à des projets et continuer à développer mon expertise.
             </p>
             <div className="hero-buttons">
               <a href="#projects" className="btn btn-primary">

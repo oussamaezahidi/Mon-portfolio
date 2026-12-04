@@ -54,7 +54,7 @@ Route::group(['middleware' => ['auth:api']], function () {
       'Collaboration d\'équipe structurée via Git'
     ],
     status: 'En cours',
-    date: 'Nov 2025 - Présent',
+    date: 'Projet en groupe',
     overview: `MoneyMaster est une solution mobile moderne et intuitive conçue pour aider les utilisateurs à optimiser et suivre leur budget personnel. Ce projet a été développé en équipe, me permettant de collaborer activement sur l'intégration et l'architecture globale.<br/><br/><strong>Mon rôle :</strong> J'ai principalement travaillé sur le développement de l'interface utilisateur en <strong>Flutter / Dart</strong>, ainsi que sur l'intégration et la consommation de l'<strong>API backend en PHP</strong>. J'ai également participé à la conception de la base de données MySQL et à l'optimisation des requêtes pour garantir des temps de réponse rapides sur mobile.`,
     challenges: {
       encountered: [
