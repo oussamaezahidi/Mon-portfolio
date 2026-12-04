@@ -116,14 +116,24 @@ const ProjectDetail = () => {
                   {project.category === 'web' ? 'Web / Full-stack' : 'Mobile'}
                 </span>
               </div>
-              <div className="meta-item">
-                <span className="meta-label">Date :</span>
-                <span className="meta-value">{project.date}</span>
-              </div>
-              <div className="meta-item">
-                <span className="meta-label">Statut :</span>
-                <span className={`meta-value ${project.status === 'En cours' ? 'status-pending' : 'status-completed'}`}>{project.status}</span>
-              </div>
+              {project.context && (
+                <div className="meta-item">
+                  <span className="meta-label">Cadre :</span>
+                  <span className="meta-value">{project.context}</span>
+                </div>
+              )}
+              {project.date && (
+                <div className="meta-item">
+                  <span className="meta-label">Date :</span>
+                  <span className="meta-value">{project.date}</span>
+                </div>
+              )}
+              {project.status && (
+                <div className="meta-item">
+                  <span className="meta-label">Statut :</span>
+                  <span className={`meta-value ${project.status === 'En cours' ? 'status-pending' : 'status-completed'}`}>{project.status}</span>
+                </div>
+              )}
             </div>
           </div>
         </div>

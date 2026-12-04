@@ -9,7 +9,7 @@ const AboutPage = () => {
       company: 'AFMA Group (Casablanca)',
       description: 'Contribution au développement d\'une application interne d\'AFMA Group en collaboration étroite avec l\'équipe technique.',
       achievements: [
-        'Prise en main et utilisation d\'Angular et C# (.NET)',
+        'Découverte de nouvelles technologies pour la première fois : C# (.NET) et Angular',
         'Mise à jour et optimisation de fonctionnalités existantes',
         'Collaboration d\'équipe en environnement Agile structuré'
       ]
@@ -21,29 +21,23 @@ const AboutPage = () => {
       description: 'Formation approfondie en ingénierie logicielle Full-Stack (Frontend, Backend, bases de données, applications mobiles).',
       achievements: [
         'Conception d\'architectures web basées sur MVC et API REST',
-        'Maîtrise des écosystèmes Laravel, React et Flutter',
-        'Réalisation d\'une plateforme éducative complète (EduDev) pour le projet de fin d\'études'
+        'Projets réalisés avec Laravel, React et Flutter',
+        'EduDev, plateforme de gestion des ressources pédagogiques pour le projet de fin d\'études'
       ]
     },
     {
       year: '2025 - 2026',
       title: 'Certificat Qualifiant en Entrepreneuriat',
       company: 'CMC Casablanca-Settat',
-      description: 'Formation qualifiante axée sur l\'innovation, la gestion de projet et l\'esprit d\'entreprise.',
-      achievements: [
-        'Élaboration de business plans et études de faisabilité de projets digitaux',
-        'Renforcement de l\'autonomie et de la prise d\'initiative'
-      ]
+      description: 'Certificat qualifiant suivi à la CMC Casablanca-Settat.',
+      achievements: []
     },
     {
       year: '2022',
       title: 'Baccalauréat Sciences Physiques',
       company: 'Lycée OMAR IBNO LKHATAB',
-      description: 'Obtention du baccalauréat scientifique, validant mes compétences en raisonnement logique et calcul analytique.',
-      achievements: [
-        'Introduction à l\'algorithmique et aux bases des sciences physiques',
-        'Orientation vers les métiers du digital et du génie logiciel'
-      ]
+      description: 'Baccalauréat en Sciences Physiques obtenu au Lycée Omar Ibno Lkhatab.',
+      achievements: []
     }
   ];
 
@@ -108,14 +102,14 @@ const AboutPage = () => {
                 </div>
                 <p className="timeline-page-description">{item.description}</p>
                 
-                <div className="achievements">
+                {item.achievements.length > 0 && <div className="achievements">
                   <h4>Réalisations clés :</h4>
                   <ul>
                     {item.achievements.map((achievement, i) => (
                       <li key={i}>{achievement}</li>
                     ))}
                   </ul>
-                </div>
+                </div>}
               </div>
             ))}
           </div>

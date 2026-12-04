@@ -66,7 +66,7 @@ const About = () => {
       details: [
         'Collaboration étroite au sein d\'une équipe de développeurs en méthodologie Agile.',
         'Mise à jour et optimisation de fonctionnalités existantes.',
-        'Découverte et prise en main de C# (.NET) et Angular.',
+        'Découverte de nouvelles technologies pour la première fois : C# (.NET) et Angular.',
         'Application des bonnes pratiques de développement et d\'architectures modernes.'
       ]
     }
@@ -110,7 +110,7 @@ const About = () => {
                 Ma formation m’a permis de réaliser notamment <strong>EduDev</strong>, une plateforme pédagogique avec Laravel et React, et de contribuer à <strong>MoneyMaster</strong>, une application Flutter connectée à une API PHP.
               </p>
               <p className="bio-text">
-                Sérieux, rigoureux et autonome, je recherche une première opportunité professionnelle pour contribuer à des projets et continuer à développer mon expertise.
+                Sérieux, rigoureux, autonome et motivé, je recherche une première opportunité professionnelle pour mettre mes compétences au service d’une entreprise, contribuer à des projets innovants et continuer à développer mon expertise.
               </p>
             </div>
 

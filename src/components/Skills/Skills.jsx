@@ -14,8 +14,7 @@ const Skills = () => {
       skills: [
         { name: 'PHP' },
         { name: 'Laravel' },
-        { name: 'API REST' },
-        { name: 'C# (.NET) — expérience en stage' }
+        { name: 'API REST' }
       ]
     },
     {
@@ -24,8 +23,7 @@ const Skills = () => {
       skills: [
         { name: 'React' },
         { name: 'JavaScript (ES6+)' },
-        { name: 'HTML5 & CSS3' },
-        { name: 'Angular — expérience en stage' }
+        { name: 'HTML5 & CSS3' }
       ]
     },
     {
