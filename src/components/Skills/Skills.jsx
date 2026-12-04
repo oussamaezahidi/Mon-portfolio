@@ -50,7 +50,6 @@ const Skills = () => {
         { name: 'Java' },
         { name: 'PHP' },
         { name: 'JavaScript' },
-        { name: 'R' },
         { name: 'Python' },
         { name: 'C++' },
         { name: 'C# (notions)' }
@@ -77,9 +76,12 @@ const Skills = () => {
       ]
     },
     {
-      category: 'Méthodologies',
+      category: 'Modélisation & Méthodologies',
       icon: <FaTasks style={{ color: '#ec4899' }} />,
       skills: [
+        { name: 'Merise' },
+        { name: 'MCD' },
+        { name: 'MLD' },
         { name: 'Scrum' },
         { name: 'Agile' }
       ]
