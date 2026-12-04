@@ -122,6 +122,12 @@ const ProjectDetail = () => {
                   <span className="meta-value">{project.context}</span>
                 </div>
               )}
+              {project.role && (
+                <div className="meta-item">
+                  <span className="meta-label">Rôle :</span>
+                  <span className="meta-value">{project.role}</span>
+                </div>
+              )}
               {project.date && (
                 <div className="meta-item">
                   <span className="meta-label">Date :</span>

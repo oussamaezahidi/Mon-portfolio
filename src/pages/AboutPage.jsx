@@ -4,21 +4,29 @@ import './AboutPage.css';
 const AboutPage = () => {
   const timelineData = [
     {
+      year: '3e année — en cours',
+      title: 'Licence en Génie Logiciel',
+      company: 'ESTEM',
+      description: 'Licence en cours à l’ESTEM.',
+      achievements: []
+    },
+    {
       year: 'Mars - Avril 2026',
       title: 'Stagiaire Développeur Web',
       company: 'AFMA Group (Casablanca)',
       description: 'Contribution au développement d\'une application interne d\'AFMA Group en collaboration étroite avec l\'équipe technique.',
       achievements: [
-        'Découverte de nouvelles technologies pour la première fois : C# (.NET) et Angular',
-        'Mise à jour et optimisation de fonctionnalités existantes',
-        'Collaboration d\'équipe en environnement Agile structuré'
+        'Contribution à la mise à jour et à l’optimisation de fonctionnalités de l’application interne.',
+        'Prise en main et utilisation de C# (.NET) et d’Angular sur l’application.',
+        'Application des bonnes pratiques dans un environnement structuré et compréhension d’une architecture web moderne.',
+        'Travail en équipe de développeurs.'
       ]
     },
     {
       year: '2024 - 2026',
       title: 'Technicien Spécialisé — Développement Digital',
       company: 'CMC Casablanca-Settat (OFPPT)',
-      description: 'Formation approfondie en ingénierie logicielle Full-Stack (Frontend, Backend, bases de données, applications mobiles).',
+      description: 'Technicien Spécialisé en Développement Digital, option Full-Stack (OFPPT).',
       achievements: [
         'Conception d\'architectures web basées sur MVC et API REST',
         'Projets réalisés avec Laravel, React et Flutter',
@@ -29,48 +37,15 @@ const AboutPage = () => {
       year: '2025 - 2026',
       title: 'Certificat Qualifiant en Entrepreneuriat',
       company: 'CMC Casablanca-Settat',
-      description: 'Certificat qualifiant suivi à la CMC Casablanca-Settat.',
+      description: 'Certificat qualifiant en entrepreneuriat à la CMC Casablanca-Settat.',
       achievements: []
     },
     {
       year: '2022',
       title: 'Baccalauréat Sciences Physiques',
       company: 'Lycée OMAR IBNO LKHATAB',
-      description: 'Baccalauréat en Sciences Physiques obtenu au Lycée Omar Ibno Lkhatab.',
+      description: 'Baccalauréat en Sciences Physiques.',
       achievements: []
-    }
-  ];
-
-  const passions = [
-    {
-      icon: '💻',
-      title: 'Développement Web',
-      description: 'Conception d\'interfaces utilisateur esthétiques et de backends robustes.'
-    },
-    {
-      icon: '📱',
-      title: 'Applications Mobiles',
-      description: 'Création d\'expériences multiplateformes interactives avec Flutter.'
-    },
-    {
-      icon: '🏗️',
-      title: 'Architecture Logicielle',
-      description: 'Mise en place de structures maintenables et découplées (API REST, MVC).'
-    },
-    {
-      icon: '⚡',
-      title: 'Optimisation & Clean Code',
-      description: 'Écriture d\'un code clair, structuré, réutilisable et performant.'
-    },
-    {
-      icon: '🤝',
-      title: 'Esprit d\'Équipe',
-      description: 'Partage de connaissances et collaboration efficace en méthodologie Scrum.'
-    },
-    {
-      icon: '📚',
-      title: 'Veille Technologique',
-      description: 'Apprentissage permanent pour maîtriser les derniers standards industriels.'
     }
   ];
 
@@ -110,23 +85,6 @@ const AboutPage = () => {
                     ))}
                   </ul>
                 </div>}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Passions Section */}
-      <section className="passions-section">
-        <div className="container">
-          <h2 className="section-title">Mes Secteurs d'Intérêt</h2>
-          
-          <div className="passions-grid">
-            {passions.map((passion, index) => (
-              <div key={index} className="passion-card glass-card">
-                <div className="passion-icon">{passion.icon}</div>
-                <h3 className="passion-title">{passion.title}</h3>
-                <p className="passion-description">{passion.description}</p>
               </div>
             ))}
           </div>

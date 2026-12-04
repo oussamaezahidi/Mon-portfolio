@@ -79,11 +79,8 @@ const Contact = () => {
               <h4>Disponibilité</h4>
               <div className="availability-status">
                 <span className="status-indicator available"></span>
-                <span>À la recherche d’une première opportunité professionnelle</span>
+                <span>Disponible immédiatement</span>
               </div>
-              <p className="response-time">
-                Contact : oussamaezahidi@gmail.com
-              </p>
             </div>
           </div>
         </div>

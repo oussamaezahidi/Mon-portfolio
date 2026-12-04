@@ -12,10 +12,10 @@ const Hero = () => {
             <h1 className="hero-title">
               Bonjour, je suis <span className="highlight">Oussama Ezahidi</span>
             </h1>
-            <h2 className="hero-subtitle">Junior Full Stack Developer</h2>
+            <h2 className="hero-subtitle">Développeur Full Stack Junior</h2>
             <p className="hero-description">
-              Diplômé en Développement Digital, option Full-Stack, je crée des applications web et mobiles avec Laravel, React et Flutter.
-              Je recherche une première opportunité professionnelle pour contribuer à des projets et continuer à développer mon expertise.
+              Diplômé Technicien Spécialisé en Développement Digital et étudiant en Licence Génie Logiciel à l’ESTEM.
+              Je conçois des applications web et mobiles avec Laravel, React, PHP, Java, JavaScript, Flutter et MySQL, et développe des API REST sécurisées par JWT avec gestion des rôles.
             </p>
             <div className="hero-buttons">
               <a href="#projects" className="btn btn-primary">

@@ -40,7 +40,7 @@ const Footer = () => {
               <span className="logo-text">Oussama Ezahidi<span className="logo-dot">.</span></span>
             </div>
             <p className="footer-description">
-              Junior Full Stack Developer. Passionné par le développement web et mobile et la création d'applications modernes, performantes et structurées.
+              Développeur Full Stack Junior. Étudiant en Licence Génie Logiciel à l’ESTEM.
             </p>
           </div>
 
@@ -66,6 +66,10 @@ const Footer = () => {
               <span className="tech-tag">PHP</span>
               <span className="tech-tag">MySQL</span>
               <span className="tech-tag">JavaScript</span>
+              <span className="tech-tag">Java</span>
+              <span className="tech-tag">MongoDB</span>
+              <span className="tech-tag">Angular (notions)</span>
+              <span className="tech-tag">C# (notions)</span>
               <span className="tech-tag">REST API</span>
               <span className="tech-tag">Git</span>
             </div>

@@ -27,33 +27,39 @@ const About = () => {
     { 
       label: 'Formation', 
       icon: <FaGraduationCap style={{ marginRight: '8px', color: 'var(--secondary-color)', fontSize: '0.9rem' }} />, 
-      value: 'Technicien Spécialisé (CMC)' 
+      value: 'Licence Génie Logiciel — ESTEM (3e année)'
     },
     { 
       label: 'Disponibilité', 
       icon: <FaBriefcase style={{ marginRight: '8px', color: 'var(--secondary-color)', fontSize: '0.9rem' }} />, 
-      value: 'À la recherche d’une première opportunité'
+      value: 'Disponible immédiatement'
     }
   ];
 
   const education = [
     {
+      year: '3e année — en cours',
+      title: 'Licence en Génie Logiciel',
+      institution: 'ESTEM',
+      description: 'Licence en cours à l’ESTEM.'
+    },
+    {
       year: '2024 - 2026',
       title: 'Technicien Spécialisé — Développement Digital (Full-Stack)',
       institution: 'CMC Casablanca-Settat (OFPPT)',
-      description: 'Formation approfondie en technologies web (React, Laravel, JavaScript, PHP, MySQL) et mobile (Flutter). Conception, gestion de bases de données et architecture logicielle.'
+      description: 'Diplôme de Technicien Spécialisé en Développement Digital, option Full-Stack (OFPPT).'
     },
     {
       year: '2025 - 2026',
       title: 'Certificat Qualifiant en Entrepreneuriat',
       institution: 'CMC Casablanca-Settat',
-      description: 'Acquisition de compétences en gestion de projets innovants, création d\'entreprise et développement de compétences entrepreneuriales.'
+      description: 'Certificat qualifiant en entrepreneuriat.'
     },
     {
       year: '2022',
       title: 'Baccalauréat Sciences Physiques',
       institution: 'Lycée OMAR IBNO LKHATAB',
-      description: 'Obtention du baccalauréat scientifique avec une base solide en mathématiques et en physique.'
+      description: 'Baccalauréat en Sciences Physiques.'
     }
   ];
 
@@ -64,10 +70,10 @@ const About = () => {
       company: 'AFMA Group (Casablanca)',
       description: 'Participation au développement et à l\'amélioration d\'une application interne de l\'entreprise.',
       details: [
-        'Collaboration étroite au sein d\'une équipe de développeurs en méthodologie Agile.',
-        'Mise à jour et optimisation de fonctionnalités existantes.',
-        'Découverte de nouvelles technologies pour la première fois : C# (.NET) et Angular.',
-        'Application des bonnes pratiques de développement et d\'architectures modernes.'
+        'Contribution à la mise à jour et à l’optimisation de fonctionnalités d’une application interne, au sein d’une équipe de développeurs.',
+        'Prise en main et utilisation de C# (.NET) et d’Angular sur l’application.',
+        'Application des bonnes pratiques de développement dans un environnement structuré.',
+        'Compréhension d’une architecture web moderne et travail en équipe.'
       ]
     }
   ];
@@ -106,11 +112,11 @@ const About = () => {
             <div className="bio-block glass-card">
               <h3 className="subsection-title">Profil Professionnel</h3>
               <p className="bio-text">
-                Diplômé en <strong>Développement Digital, option Full-Stack</strong>, je conçois des applications web et mobiles.
-                Ma formation m’a permis de réaliser notamment <strong>EduDev</strong>, une plateforme pédagogique avec Laravel et React, et de contribuer à <strong>MoneyMaster</strong>, une application Flutter connectée à une API PHP.
+                Développeur Full Stack Junior, diplômé <strong>Technicien Spécialisé en Développement Digital (OFPPT)</strong> et étudiant en <strong>Licence en Génie Logiciel à l’ESTEM</strong> (3e année).
+                Je conçois des applications web et mobiles avec Laravel, React, PHP, Java, JavaScript, Flutter et MySQL, et développe des API REST sécurisées par JWT avec gestion des rôles.
               </p>
               <p className="bio-text">
-                Sérieux, rigoureux, autonome et motivé, je recherche une première opportunité professionnelle pour mettre mes compétences au service d’une entreprise, contribuer à des projets innovants et continuer à développer mon expertise.
+                Autonome, à l’aise en équipe et rapide à apprendre, je recherche une première opportunité professionnelle pour contribuer à des projets concrets.
               </p>
             </div>
 

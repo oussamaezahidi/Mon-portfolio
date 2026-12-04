@@ -14,7 +14,10 @@ const Skills = () => {
       skills: [
         { name: 'PHP' },
         { name: 'Laravel' },
-        { name: 'API REST' }
+        { name: 'Java' },
+        { name: 'API REST' },
+        { name: 'Authentification JWT' },
+        { name: 'Gestion des rôles' }
       ]
     },
     {
@@ -23,32 +26,33 @@ const Skills = () => {
       skills: [
         { name: 'React' },
         { name: 'JavaScript (ES6+)' },
-        { name: 'HTML5 & CSS3' }
+        { name: 'HTML5 & CSS3' },
+        { name: 'Angular (notions)' }
       ]
     },
     {
       category: 'Développement Mobile',
       icon: <FaMobileAlt style={{ color: '#10b981' }} />,
-      skills: [
-        { name: 'Flutter' }
-      ]
+      skills: [{ name: 'Flutter' }]
     },
     {
       category: 'Bases de Données',
       icon: <FaDatabase style={{ color: '#f59e0b' }} />,
       skills: [
         { name: 'MySQL' },
-        { name: 'phpMyAdmin' }
+        { name: 'MongoDB' }
       ]
     },
     {
       category: 'Langages de Programmation',
       icon: <FaCode style={{ color: '#3b82f6' }} />,
       skills: [
+        { name: 'Java' },
         { name: 'PHP' },
         { name: 'JavaScript' },
         { name: 'Python' },
-        { name: 'C++' }
+        { name: 'C++' },
+        { name: 'C# (notions)' }
       ]
     },
     {
@@ -58,7 +62,8 @@ const Skills = () => {
         { name: 'Git & GitHub' },
         { name: 'Postman' },
         { name: 'Jira' },
-        { name: 'XAMPP' }
+        { name: 'XAMPP' },
+        { name: 'phpMyAdmin' }
       ]
     },
     {
