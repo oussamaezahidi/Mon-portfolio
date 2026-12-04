@@ -50,6 +50,7 @@ const Skills = () => {
         { name: 'Java' },
         { name: 'PHP' },
         { name: 'JavaScript' },
+        { name: 'R' },
         { name: 'Python' },
         { name: 'C++' },
         { name: 'C# (notions)' }
@@ -71,6 +72,7 @@ const Skills = () => {
       icon: <FaProjectDiagram style={{ color: '#8b5cf6' }} />,
       skills: [
         { name: 'MVC' },
+        { name: 'UML' },
         { name: 'POO (Programmation Orientée Objet)' }
       ]
     },
