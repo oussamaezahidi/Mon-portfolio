@@ -1,18 +1,18 @@
 {
   "files": {
-    "main.css": "/static/css/main.b42eb33b.css",
-    "main.js": "/static/js/main.f2b6e710.js",
-    "static/media/OussMeteo.png": "/static/media/OussMeteo.f454326df0d2c8e51696.png",
-    "static/media/CV_Oussama_Ezahidi.pdf": "/static/media/CV_Oussama_Ezahidi.7c3df838115f7df97a4e.pdf",
-    "static/media/photoProfil.jpeg": "/static/media/photoProfil.21f068cbf3a55d473154.jpeg",
-    "static/media/edudev.jpg": "/static/media/edudev.50a548d31dd9334db72e.jpg",
-    "static/media/monemaster.jpeg": "/static/media/monemaster.1a51ac277568bb4fd063.jpeg",
-    "index.html": "/index.html",
-    "main.b42eb33b.css.map": "/static/css/main.b42eb33b.css.map",
-    "main.f2b6e710.js.map": "/static/js/main.f2b6e710.js.map"
+    "main.css": "/Mon-portfolio/static/css/main.b42eb33b.css",
+    "main.js": "/Mon-portfolio/static/js/main.efb4762d.js",
+    "static/media/OussMeteo.png": "/Mon-portfolio/static/media/OussMeteo.f454326df0d2c8e51696.png",
+    "static/media/CV_Oussama_Ezahidi.pdf": "/Mon-portfolio/static/media/CV_Oussama_Ezahidi.7c3df838115f7df97a4e.pdf",
+    "static/media/photoProfil.jpeg": "/Mon-portfolio/static/media/photoProfil.21f068cbf3a55d473154.jpeg",
+    "static/media/edudev.jpg": "/Mon-portfolio/static/media/edudev.50a548d31dd9334db72e.jpg",
+    "static/media/monemaster.jpeg": "/Mon-portfolio/static/media/monemaster.1a51ac277568bb4fd063.jpeg",
+    "index.html": "/Mon-portfolio/index.html",
+    "main.b42eb33b.css.map": "/Mon-portfolio/static/css/main.b42eb33b.css.map",
+    "main.efb4762d.js.map": "/Mon-portfolio/static/js/main.efb4762d.js.map"
   },
   "entrypoints": [
     "static/css/main.b42eb33b.css",
-    "static/js/main.f2b6e710.js"
+    "static/js/main.efb4762d.js"
   ]
 }
