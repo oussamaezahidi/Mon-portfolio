@@ -147,10 +147,10 @@ const AboutPage = () => {
             Vous recherchez un développeur motivé, polyvalent et rigoureux pour renforcer votre équipe technique ?
           </p>
           <div className="cta-buttons">
-            <a href="/#contact" className="btn btn-primary">
+            <a href={`${process.env.PUBLIC_URL}/#contact`} className="btn btn-primary">
               Me contacter ✉️
             </a>
-            <a href="/#projects" className="btn btn-secondary">
+            <a href={`${process.env.PUBLIC_URL}/#projects`} className="btn btn-secondary">
               Voir mes réalisations 🚀
             </a>
           </div>

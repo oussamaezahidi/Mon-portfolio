@@ -49,10 +49,10 @@ const Footer = () => {
             <h3 className="footer-title">Navigation</h3>
             <ul className="footer-links">
               <li><a href="/">Accueil</a></li>
-              <li><a href="/#about">À propos</a></li>
-              <li><a href="/#projects">Projets</a></li>
-              <li><a href="/#skills">Compétences</a></li>
-              <li><a href="/#contact">Contact</a></li>
+              <li><a href={`${process.env.PUBLIC_URL}/#about`}>À propos</a></li>
+              <li><a href={`${process.env.PUBLIC_URL}/#projects`}>Projets</a></li>
+              <li><a href={`${process.env.PUBLIC_URL}/#skills`}>Compétences</a></li>
+              <li><a href={`${process.env.PUBLIC_URL}/#contact`}>Contact</a></li>
             </ul>
           </div>
 

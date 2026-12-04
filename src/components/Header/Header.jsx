@@ -60,7 +60,7 @@ const Header = () => {
                 <li key={item.path} className="nav-item">
                   {item.path.startsWith('/#') ? (
                     <a 
-                      href={item.path} 
+                      href={`${process.env.PUBLIC_URL}${item.path}`}
                       className="nav-link"
                       onClick={() => handleNavClick(item.path)}
                     >

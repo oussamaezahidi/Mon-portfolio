@@ -101,7 +101,7 @@ const ProjectDetail = () => {
             <div className="project-breadcrumb">
               <Link to="/">Accueil</Link>
               <span> / </span>
-              <a href="/#projects">Projets</a>
+              <a href={`${process.env.PUBLIC_URL}/#projects`}>Projets</a>
               <span> / </span>
               <span>{project.title}</span>
             </div>
@@ -247,7 +247,7 @@ const ProjectDetail = () => {
                     Code Source (GitHub)
                   </a>
                   <a 
-                    href="/#contact"
+                    href={`${process.env.PUBLIC_URL}/#contact`}
                     className="btn btn-secondary"
                     style={{ width: '100%', marginTop: '12px' }}
                   >

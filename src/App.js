@@ -8,8 +8,9 @@ import ProjectDetail from './pages/ProjectDetail';
 import './App.css';
 
 function App() {
+  const routerBasename = new URL(process.env.PUBLIC_URL || '/', window.location.origin).pathname.replace(/\/$/, '') || '/';
   return (
-    <Router>
+    <Router basename={routerBasename}>
       <div className="App">
         <Header />
         <main className="main-content">
