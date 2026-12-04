@@ -12,83 +12,85 @@ const Skills = () => {
       category: 'Backend & API',
       icon: <FaServer style={{ color: '#4F46E5' }} />,
       skills: [
-        { name: 'PHP', level: 85 },
-        { name: 'Laravel', level: 80 },
-        { name: 'API REST', level: 85 }
+        { name: 'PHP' },
+        { name: 'Laravel' },
+        { name: 'API REST' },
+        { name: 'C# (.NET) — expérience en stage' }
       ]
     },
     {
       category: 'Frontend & UI',
       icon: <FaLaptopCode style={{ color: '#0ea5e9' }} />,
       skills: [
-        { name: 'React', level: 80 },
-        { name: 'JavaScript (ES6+)', level: 85 },
-        { name: 'HTML5 & CSS3', level: 90 }
+        { name: 'React' },
+        { name: 'JavaScript (ES6+)' },
+        { name: 'HTML5 & CSS3' },
+        { name: 'Angular — expérience en stage' }
       ]
     },
     {
       category: 'Développement Mobile',
       icon: <FaMobileAlt style={{ color: '#10b981' }} />,
       skills: [
-        { name: 'Flutter', level: 75 }
+        { name: 'Flutter' }
       ]
     },
     {
       category: 'Bases de Données',
       icon: <FaDatabase style={{ color: '#f59e0b' }} />,
       skills: [
-        { name: 'MySQL', level: 85 },
-        { name: 'phpMyAdmin', level: 85 }
+        { name: 'MySQL' },
+        { name: 'phpMyAdmin' }
       ]
     },
     {
       category: 'Langages de Programmation',
       icon: <FaCode style={{ color: '#3b82f6' }} />,
       skills: [
-        { name: 'PHP', level: 85 },
-        { name: 'JavaScript', level: 85 },
-        { name: 'Python', level: 70 },
-        { name: 'C++', level: 60 }
+        { name: 'PHP' },
+        { name: 'JavaScript' },
+        { name: 'Python' },
+        { name: 'C++' }
       ]
     },
     {
       category: 'Outils',
       icon: <FaTools style={{ color: '#64748b' }} />,
       skills: [
-        { name: 'Git & GitHub', level: 85 },
-        { name: 'Postman', level: 80 },
-        { name: 'Jira', level: 75 },
-        { name: 'XAMPP', level: 85 }
+        { name: 'Git & GitHub' },
+        { name: 'Postman' },
+        { name: 'Jira' },
+        { name: 'XAMPP' }
       ]
     },
     {
       category: 'Architecture & Concepts',
       icon: <FaProjectDiagram style={{ color: '#8b5cf6' }} />,
       skills: [
-        { name: 'MVC', level: 85 },
-        { name: 'POO (Programmation Orientée Objet)', level: 85 }
+        { name: 'MVC' },
+        { name: 'POO (Programmation Orientée Objet)' }
       ]
     },
     {
       category: 'Méthodologies',
       icon: <FaTasks style={{ color: '#ec4899' }} />,
       skills: [
-        { name: 'Scrum', level: 80 },
-        { name: 'Agile', level: 80 }
+        { name: 'Scrum' },
+        { name: 'Agile' }
       ]
     }
   ];
 
   const certifications = [
-    { title: 'SEO Essentials with Semrush', issuer: 'Semrush', year: '2025' },
-    { title: 'Programming Advices — Algorithms (Niv. 1 à 3)', issuer: 'Programming Advices', year: '2025' },
-    { title: 'Programming Advices — C++ (Niv. 1 & 2)', issuer: 'Programming Advices', year: '2024' }
+    { title: 'SEO Essentials with Semrush', issuer: 'Semrush' },
+    { title: 'Programming Advices — Algorithms (Niv. 1 à 3)', issuer: 'Programming Advices' },
+    { title: 'Programming Advices — C++ (Niv. 1 & 2)', issuer: 'Programming Advices' }
   ];
 
   const languages = [
-    { name: 'Arabe', level: 'Natif', percentage: 100 },
-    { name: 'Français', level: 'Professionnel', percentage: 85 },
-    { name: 'Anglais', level: 'Intermédiaire technique', percentage: 75 }
+    { name: 'Arabe', level: 'Natif' },
+    { name: 'Français', level: 'Professionnel' },
+    { name: 'Anglais', level: 'Intermédiaire technique' }
   ];
 
   const softSkills = [
@@ -113,13 +115,7 @@ const Skills = () => {
               <div className="skill-items-list">
                 {cat.skills.map((skill, sIdx) => (
                   <div key={sIdx} className="skill-item">
-                    <div className="skill-info">
-                      <span className="skill-name">{skill.name}</span>
-                      <span className="skill-percentage">{skill.level}%</span>
-                    </div>
-                    <div className="skill-bar-bg">
-                      <div className="skill-bar-fill" style={{ width: `${skill.level}%` }}></div>
-                    </div>
+                    <span className="skill-name">{skill.name}</span>
                   </div>
                 ))}
               </div>
@@ -139,9 +135,9 @@ const Skills = () => {
               {certifications.map((cert, idx) => (
                 <div key={idx} className="cert-item">
                   <div className="cert-dot"></div>
-                  <div className="cert-content">
+                    <div className="cert-content">
                     <h4>{cert.title}</h4>
-                    <p>{cert.issuer} • {cert.year}</p>
+                    <p>{cert.issuer}</p>
                   </div>
                 </div>
               ))}
@@ -160,9 +156,6 @@ const Skills = () => {
                   <div className="lang-info">
                     <span className="lang-name">{lang.name}</span>
                     <span className="lang-level">{lang.level}</span>
-                  </div>
-                  <div className="lang-bar-bg">
-                    <div className="lang-bar-fill" style={{ width: `${lang.percentage}%` }}></div>
                   </div>
                 </div>
               ))}

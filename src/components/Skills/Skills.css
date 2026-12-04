@@ -61,6 +61,12 @@
   color: var(--text-secondary);
 }
 
+.skill-item {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
 .skill-percentage {
   font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 0.85rem;

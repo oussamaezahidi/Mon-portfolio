@@ -32,7 +32,7 @@ const About = () => {
     { 
       label: 'Disponibilité', 
       icon: <FaBriefcase style={{ marginRight: '8px', color: 'var(--secondary-color)', fontSize: '0.9rem' }} />, 
-      value: 'Disponible immédiatement' 
+      value: 'À la recherche d’une première opportunité'
     }
   ];
 
@@ -106,12 +106,11 @@ const About = () => {
             <div className="bio-block glass-card">
               <h3 className="subsection-title">Profil Professionnel</h3>
               <p className="bio-text">
-                Jeune diplômé en tant que <strong>Technicien Spécialisé en Développement Digital</strong>, option <strong>Full-Stack</strong>, 
-                je suis passionné par le développement web et la création d'applications performantes. 
-                Au cours de ma formation, j'ai développé plusieurs projets d'envergure en utilisant des technologies modernes telles que PHP, Laravel, React, JavaScript et MySQL.
+                Diplômé en <strong>Développement Digital, option Full-Stack</strong>, je conçois des applications web et mobiles.
+                Ma formation m’a permis de réaliser notamment <strong>EduDev</strong>, une plateforme pédagogique avec Laravel et React, et de contribuer à <strong>MoneyMaster</strong>, une application Flutter connectée à une API PHP.
               </p>
               <p className="bio-text">
-                Sérieux, rigoureux et autonome, je recherche activement une opportunité de collaboration où je pourrai mettre mes compétences techniques au service de projets innovants tout en continuant à développer mon expertise technique.
+                Sérieux, rigoureux et autonome, je recherche une première opportunité professionnelle pour contribuer à des projets et continuer à développer mon expertise.
               </p>
             </div>
 
